@@ -30,23 +30,23 @@
     "node": ">=20.6.0"
   },
   "dependencies": {
-    "argon2": "^0.44.0",
+    "argon2": "^0.45.3",
     "bcrypt": "^6.0.0",
-    "cookie": "^2.0.1",
+    "cookie": "^2.0.2",
     "cookie-parser": "^1.4.7",
     "cors": "^2.8.6",
     "cross-env": "^10.1.0",
-    "express": "^5.2.1",
-    "express-rate-limit": "^8.6.0",
-    "helmet": "^8.3.0",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
     "jsonwebtoken": "^9.0.3",
-    "mongoose": "^9.7.4",
-    "morgan": "^1.11.0",
-    "multer": "^2.2.0",
-    "nodemailer": "^9.0.3",
-    "socket.io": "^4.8.3",
+    "mongoose": "^9.13.7",
+    "morgan": "^1.12.1",
+    "multer": "^2.5.0",
+    "nodemailer": "^11.4.1",
+    "socket.io": "^4.8.4",
     "winston": "^3.19.0",
-    "zod": "^4.4.3"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/bcrypt": "^6.0.0",
@@ -55,14 +55,14 @@
     "@types/express": "^5.0.6",
     "@types/jsonwebtoken": "^9.0.10",
     "@types/morgan": "^1.9.10",
-    "@types/multer": "^2.2.0",
-    "@types/node": "^26.1.1",
-    "@types/nodemailer": "^8.0.1",
-    "oxlint": "^1.74.0",
-    "prettier": "^3.9.5",
-    "tsc-alias": "^1.9.1",
-    "tsx": "^4.23.1",
-    "typescript": "^7.0.2"
+    "@types/multer": "^2.3.0",
+    "@types/node": "^26.6.12",
+    "@types/nodemailer": "^8.0.2",
+    "oxlint": "^1.100.0",
+    "prettier": "^3.10.3",
+    "tsc-alias": "^1.9.13",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2"
   },
-  "packageManager": "pnpm@11.15.0+sha512.266f8957a30d2be6e9468e5e66bcdedd35a794175f71b067ba8504d686cce1d0c0f429b33c323c3c569ad4891e667574a49ff71d1b89a22cc66f13c65818c578"
+  "packageManager": "pnpm@12.31.0+sha512.90cdfee8c65ef9820815252693b0ca14d16bb15283fb5729d82b37dc33c46f69a0dc2539c0cca8a7f737a5a1e20a351d630611ce0809504f824daa7e36f4b9d0"
 }
