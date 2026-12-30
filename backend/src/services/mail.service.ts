@@ -11,6 +11,9 @@ interface SMTPClientInitOptions {
   provider: string;
   email: string;
   password: string;
+  
+  host?: string;
+  port?: number;
 }
 
 export class SMTPClient {
@@ -32,9 +35,9 @@ export class SMTPClient {
       // If you plan to use Ethereal for testing, you can generate test accounts manually
       // see: https://ethereal.email/
       const transporter = nodemailer.createTransport({
-        host: 'smtp.ethereal.email',
-        port: 587,
-        service: options.provider,
+        host: options?.host ?? 'smtp.ethereal.email',
+        port: options?.port ?? 587,
+        ...(!options?.host ? { service: options.provider } : {}),
         auth: {
           user: options.email,
           pass: options.password,
@@ -121,4 +124,7 @@ SMTPClient.init({
   email: ENV.SMTP_EMAIL,
   password: ENV.SMTP_PASS,
   provider: ENV.SMTP_PROVIDER,
+
+  host: ENV.SMTP_HOST,
+  port: ENV.SMTP_PORT,
 });
