@@ -34,7 +34,7 @@ const envSchema = z.object({
   SMTP_EMAIL: z.string(),
   SMTP_PASS: z.string(),
   SMTP_HOST: z.string().optional(),
-  SMTP_PORT: z.number().optional(),
+  SMTP_PORT: z.coerce.number().optional(),
 
   /** Optional SSL config */
   SSL_KEY_PATH: z.string().optional(),
